@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FacturaPro · Rescate de acceso</title>
+<style>
+  :root{--bg:#0f172a;--card:#ffffff;--muted:#64748b;--ok:#16a34a;--err:#dc2626}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:linear-gradient(160deg,var(--bg),#1e293b);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+       padding:16px;color:#0f172a}
+  .card{background:var(--card);border-radius:16px;max-width:420px;width:100%;padding:clamp(20px,5vw,32px);
+        box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  h1{font-size:clamp(1.15rem,4.5vw,1.4rem);margin:0 0 6px}
+  p{color:var(--muted);font-size:.92rem;line-height:1.5;margin:8px 0}
+  b{color:#0f172a}
+  button{width:100%;padding:13px 16px;border:0;border-radius:10px;background:var(--err);color:#fff;
+         font-size:1rem;font-weight:600;cursor:pointer;margin-top:10px}
+  button:disabled{opacity:.6;cursor:default}
+  .res{margin-top:14px;padding:12px;border-radius:10px;font-size:.92rem;display:none;line-height:1.5}
+  .res.ok{display:block;background:#f0fdf4;border:1px solid #bbf7d0;color:#14532d}
+  .res.no{display:block;background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d}
+  .foot{margin-top:16px;font-size:.8rem;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🔑 Rescate de acceso · FacturaPro</h1>
+  <p>Si <b>no puedes entrar</b> porque la app no acepta <b>admin / admin</b>, esta página borra
+     los datos guardados de la aplicación en <b>este navegador</b> (usuario y contraseña olvidados).
+     La app vuelve a su estado inicial y acepta <b>admin / admin</b>.</p>
+  <p><b>Importante:</b> guarda este archivo en la <b>misma carpeta</b> que <b>index.html</b> y ábrelo
+     en el <b>mismo navegador</b> donde usas la app. Borrar los datos también borra clientes,
+     facturas y productos guardados en ese navegador; no hay forma de recuperar una contraseña
+     olvidada sin restablecer.</p>
+  <button id="go">Borrar datos de FacturaPro</button>
+  <div class="res" id="out"></div>
+  <div class="foot">FacturaPro · Design Soft S.A.</div>
+</div>
+<script>
+document.getElementById('go').addEventListener('click',function(){
+  var out=document.getElementById('out');
+  var had=[],b=[];
+  try{
+    ['fo_app_v1','fo_last_user'].forEach(function(k){if(localStorage.getItem(k)!==null){had.push(k);b.push(k)}});
+    b.forEach(function(k){localStorage.removeItem(k)});
+    /* además limpia cualquier otra clave del estado antiguo de FacturaPro */
+    Object.keys(localStorage).forEach(function(k){if(/^fo_/.test(k)){localStorage.removeItem(k);if(had.indexOf(k)<0)had.push(k)}});
+  }catch(e){out.className='res no';out.textContent='No se pudo borrar: '+e.message;return}
+  var btn=document.getElementById('go');btn.disabled=true;btn.textContent='Datos borrados';
+  out.className='res ok';
+  out.innerHTML=had.length
+    ? '✅ Datos borrados ('+had.join(', ')+'). Ahora abre de nuevo <b>index.html</b> en este navegador y entra con<br><b>usuario: admin · contraseña: admin</b>'
+    : '✅ No había datos guardados que borrar en este navegador. Abre <b>index.html</b> y entra con<br><b>usuario: admin · contraseña: admin</b> — si sigue sin funcionar, es que estás abriendo un <b>index.html viejo</b>: descarga la versión nueva.';
+});
+</script>
+</body>
+</html>

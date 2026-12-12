@@ -1,0 +1,23 @@
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Java / build
+build/
+*.class
+obj/
+
+# Sistema Android (descargas locales del SDK)
+*.zip
+ecj.jar
+
+# Firma y artefactos generados (v5.3)
+*.keystore
+android/.keystore.pass
+apk/
+android/assets/www/index.html
+
+# Python
+__pycache__/
+*.pyc

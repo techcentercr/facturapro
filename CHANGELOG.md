@@ -88,6 +88,16 @@ sin nuevos permisos de red ni servicios externos.
   facturas y productos se conservan. Resuelve el caso de un navegador con una
   contraseña anterior que ya no se recuerda, sin recurrir a la consola.
   4 pruebas nuevas de `resetAdminPass`: 40 en total.
+- **Rescate por URL (`?reset=1`)**: abrir `index.html?reset=1` borra las claves
+  de FacturaPro del navegador y recarga limpio (vuelve a `admin`/`admin`),
+  quitando el parámetro de la URL. Funciona igual en GitHub Pages que en
+  local y no requiere consola ni archivos extra — útil cuando en la página
+  publicada quedó un estado o una versión anterior que bloquea el ingreso.
+- **Marcador de versión**: el pie de la pantalla de entrada muestra la versión
+  (p. ej. "· v5.4.4") para verificar de un vistazo qué versión está publicada
+  en GitHub Pages.
+- Texto de la pantalla de "Primer uso" actualizado: la credencial de fábrica
+  es `admin`/`admin` (decía que no se publicaba contraseña por defecto).
 
 ### Cambiado
 - **Credencial inicial `admin` / `admin`**: en instalaciones nuevas el usuario

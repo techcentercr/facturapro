@@ -74,6 +74,50 @@ sin nuevos permisos de red ni servicios externos.
 - Versión unificada 5.4.0 (manifest, sidebar, Acerca de).
 
 ### Corregido
+- **Cambio de contraseña en Ajustes (crítico)**: comparaba contra SHA-256 de 1
+  ronda y todos los usuarios nuevos ya tienen PBKDF2 — el cambio siempre
+  fallaba con "La contraseña actual no es correcta"; y al "funcionar" guardaba
+  el hash degradado. Ahora usa `verifyPass` (soporta legacy y PBKDF2) y guarda
+  el nuevo hash con PBKDF2. Verificado en navegador: cambio → logout → ingreso
+  con la contraseña nueva.
+- **XML Hacienda (crítico)**: `CodigoTarifaIVA` era fijo `08` (13 %) para toda
+  línea gravada — con productos a 4/8/1/2 % el XML era rechazable y el
+  `TotalDesgloseImpuesto` agrupaba todas las tarifas bajo 08. Nuevo mapa de
+  códigos v4.4 (01=4, 03=1, 04=2, 07=8, 08=13) y un bloque de desglose por
+  cada tarifa presente. `FechaEmision` se compone en UTC−6 real (antes horas
+  del dispositivo con sufijo fijo −06:00) y `FechaEmisionIR` de NC/ND usa la
+  fecha del documento referenciado. `PrecioUnitario` se redondea antes de
+  calcular montos y el % de exoneración heredado de líneas viejas ya no
+  contradice al total de la app.
+- **Carrito POS (crítico)**: ignoraba la tarifa por producto y mostraba/cobraba
+  13 % para todo; el tiquete sí la aplicaba. Ahora carrito y cobro usan la
+  misma tarifa (verificado: producto a 8 % cobra ₡1 080 y no ₡1 130) y la
+  etiqueta muestra el porcentaje real.
+- **"Ventas POS de hoy" y cierre de caja**: comparaban con la fecha UTC; en
+  Costa Rica (UTC−6) toda venta desde las 18:00 desaparecía del día. Ahora
+  fecha local (`dayKey`).
+- **KPI "Por cobrar"**: sumaba el total de las facturas a crédito sin restar
+  abonos (quedaba inflado); ahora usa `invoiceBalance` igual que Pagos y
+  Estados de cuenta.
+- **Estados de cuenta**: los tiquetes/facturas al contado figuraban como
+  "cargo" sin abono → deuda eterna por ventas ya pagadas. Solo el crédito
+  genera cargo.
+- **Importación de respaldo**: aceptaba cualquier JSON con 3 arrays y podía
+  dejar el estado inservible (pérdida silenciosa). Ahora exige `company` y
+  `seq`; si el estado local está dañado, se guarda una copia en
+  `fo_app_v1_corrupt` antes de reiniciar.
+- **XSS en avisos**: códigos de producto, cédulas y nombres de ruta llegaban
+  sin escapar a `toast()`/`askConfirm()` (innerHTML) — escapados.
+- Texto con marcadores literales ("₡{r}", "{n} productos") en Fidelidad,
+  Tienda y Subsidios: `t()` → `tf()`; claves i18n faltantes
+  (`gcat.insumos`, `pay.fidelidad`, `pos.ivaRate`, `pos.exento`) añadidas en
+  es/en; etiqueta fija "IVA (13%)" ahora genérica; la ND ya no se muestra con
+  signo negativo en listas; guard contra facturas eliminadas al guardar una
+  ruta.
+- Pendiente documentado (revisión externa): plazo de crédito editable en XML,
+  botón STAG bloqueado por CSP, textos ES hardcodeados en respaldo CSV,
+  indicador persistente de error de guardado y criterio de edición de
+  rechazadas. 42 pruebas unitarias en verde.
 - **Login confuso**: el campo "Usuario o email" mostraba `admin` solo como
   placeholder (texto de fondo), así que parecía lleno y el botón fallaba con
   "Ingresa usuario y contraseña". Ahora el último usuario usado se prellena

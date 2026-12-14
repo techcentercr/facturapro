@@ -486,7 +486,7 @@ td.actions{display:flex;gap:6px;align-items:center}
 <script>
 /* branding (#39) + hash de build (#38), inyectados por build_html.py */
 window.BRANDING={"product": "FacturaPro", "productHtml": "Factura<span>Pro</span>", "vendor": "Design Soft S.A.", "version": "5.4.0", "accent": "#c9a227", "title": "FacturaPro · Sistema de facturación"};
-window.BUILD_HASH="b513c9a";
+window.BUILD_HASH="fd0e0b2";
 const I18N = {
 es:{
   'nav.group.main':'Principal','nav.group.system':'Sistema','nav.group.modules':'Módulos',
@@ -515,7 +515,7 @@ es:{
   'common.desc':'Descripción','common.disc':'Desc. %','common.iva':'IVA','common.none':'Sin registros','common.ivaLabel':'Grava IVA',
   'st.aceptada':'Aceptada','st.pendiente':'Pendiente','st.rechazada':'Rechazada','st.borrador':'Borrador',
   'type.FE':'Factura electrónica','type.TE':'Tiquete electrónico','type.NC':'Nota de crédito','type.ND':'Nota de débito',
-  'pay.efectivo':'Efectivo','pay.tarjeta':'Tarjeta','pay.sinpe':'SINPE Móvil','pay.trans':'Transferencia','pay.credito':'Crédito',
+  'pay.efectivo':'Efectivo','pay.tarjeta':'Tarjeta','pay.sinpe':'SINPE Móvil','pay.trans':'Transferencia','pay.credito':'Crédito','pay.fidelidad':'Puntos de fidelidad',
   'id.fisica':'Física','id.juridica':'Jurídica',
   'cat.insumos':'Insumos','cat.equipos':'Equipos','cat.software':'Software','cat.servicios':'Servicios',
   'unit.unid':'unid','unit.rollo':'rollo','unit.licencia':'licencia','unit.hora':'hora','unit.servicio':'servicio',
@@ -530,7 +530,7 @@ es:{
   'ed.new':'Nuevo comprobante','ed.edit':'Editar comprobante {n}','ed.type':'Tipo de comprobante','ed.client':'Cliente',
   'ed.pay':'Método de pago','ed.note':'Nota interna','ed.items':'Líneas de detalle','ed.addProd':'Agregar producto',
   'ed.choose':'Elegir producto…','ed.linesEmpty':'Agrega al menos un producto al comprobante.','ed.subtotal':'Subtotal',
-  'ed.iva':'IVA (13%)','ed.total':'Total','ed.draft':'Guardar borrador','ed.send':'Guardar y enviar a Hacienda',
+  'ed.iva':'IVA','ed.total':'Total','ed.draft':'Guardar borrador','ed.send':'Guardar y enviar a Hacienda',
   'ed.err.client':'Selecciona un cliente válido.','ed.err.lines':'Agrega al menos una línea con cantidad mayor a cero.',
   'dt.meta':'Datos del comprobante','dt.emitter':'Emisor','dt.client':'Cliente','dt.docData':'Documento',
   'dt.pay':'Método de pago','dt.note':'Nota','dt.items':'Detalle de líneas','dt.seq':'Consecutivo','dt.status':'Estado Hacienda',
@@ -639,7 +639,7 @@ es:{
   't.qConverted':'{q} convertida en borrador {n}','pq.title':'PROFORMA · COTIZACIÓN','pq.valid':'Válida hasta','pq.note':'Condiciones',
   'pos.title':'Punto de Venta','pos.sub':'Venta rápida con cobro inmediato y tiquete electrónico',
   'pos.search':'Buscar producto…','pos.cart':'Carrito','pos.empty':'Carrito vacío — toca un producto para agregarlo',
-  'pos.client':'Cliente (opcional)','pos.walkin':'Cliente contado','pos.pay':'Método de pago','pos.charge':'Cobrar {n}','pos.cancel':'Vaciar',
+  'pos.client':'Cliente (opcional)','pos.walkin':'Cliente contado','pos.pay':'Método de pago','pos.charge':'Cobrar {n}','pos.cancel':'Vaciar','pos.ivaRate':'IVA {n}%','pos.exento':'exento',
   'pos.noStock':'Agotado','pos.needItems':'Agrega al menos un producto al carrito.','pos.ok':'Tiquete {n} cobrado · {m}',
   'pos.today':'Ventas POS de hoy','pos.close':'Cerrar caja','pos.closeDone':'Cierre de caja registrado · {n}',
   'pos.byMethod':'Cobrado por método','pos.history':'Historial de cierres de caja','pos.count':'{n} tiquetes','pos.print':'Imprimir tiquete','pos.done':'Listo',
@@ -654,7 +654,7 @@ es:{
   'gf.new':'Nuevo gasto','gf.edit':'Editar gasto','gf.date':'Fecha','gf.cat':'Categoría','gf.supplier':'Proveedor','gf.desc':'Descripción',
   'gf.amount':'Monto (sin IVA)','gf.iva':'Grava IVA 13%','gf.pay':'Método de pago','gf.err':'Completa el proveedor y un monto mayor a cero.',
   'gcat.alquiler':'Alquiler','gcat.servicios':'Servicios públicos','gcat.salarios':'Salarios y planilla','gcat.transporte':'Transporte',
-  'gcat.publicidad':'Publicidad','gcat.otros':'Otros',
+  'gcat.publicidad':'Publicidad','gcat.insumos':'Insumos','gcat.otros':'Otros',
   't.expSaved':'Gasto guardado','t.expDeleted':'Gasto eliminado','del.exp':'¿Eliminar el gasto de {n}?','ga.export':'Exportar gastos',
   'pg.title':'Pagos y recibos','pg.sub':'Registra abonos de clientes e imprime recibos','pg.new':'Registrar pago','pg.count':'{n} recibos',
   'pg.col.rec':'Recibo','pg.col.inv':'Factura','pg.col.amount':'Abono','pg.col.method':'Método','pg.search':'Recibo o cliente…',
@@ -766,7 +766,7 @@ en:{
   'common.desc':'Description','common.disc':'Disc. %','common.iva':'VAT','common.none':'No records','common.ivaLabel':'VAT applies',
   'st.aceptada':'Accepted','st.pendiente':'Pending','st.rechazada':'Rejected','st.borrador':'Draft',
   'type.FE':'Electronic invoice','type.TE':'Electronic ticket','type.NC':'Credit note','type.ND':'Debit note',
-  'pay.efectivo':'Cash','pay.tarjeta':'Card','pay.sinpe':'SINPE Mobile','pay.trans':'Bank transfer','pay.credito':'Credit',
+  'pay.efectivo':'Cash','pay.tarjeta':'Card','pay.sinpe':'SINPE Mobile','pay.trans':'Bank transfer','pay.credito':'Credit','pay.fidelidad':'Loyalty points',
   'id.fisica':'Individual','id.juridica':'Company',
   'cat.insumos':'Supplies','cat.equipos':'Equipment','cat.software':'Software','cat.servicios':'Services',
   'unit.unid':'unit','unit.rollo':'roll','unit.licencia':'license','unit.hora':'hour','unit.servicio':'service',
@@ -781,7 +781,7 @@ en:{
   'ed.new':'New document','ed.edit':'Edit document {n}','ed.type':'Document type','ed.client':'Client',
   'ed.pay':'Payment method','ed.note':'Internal note','ed.items':'Line items','ed.addProd':'Add product',
   'ed.choose':'Choose product…','ed.linesEmpty':'Add at least one product to the document.','ed.subtotal':'Subtotal',
-  'ed.iva':'VAT (13%)','ed.total':'Total','ed.draft':'Save draft','ed.send':'Save & send to Treasury',
+  'ed.iva':'VAT','ed.total':'Total','ed.draft':'Save draft','ed.send':'Save & send to Treasury',
   'ed.err.client':'Select a valid client.','ed.err.lines':'Add at least one line with quantity greater than zero.',
   'dt.meta':'Document details','dt.emitter':'Issuer','dt.client':'Client','dt.docData':'Document',
   'dt.pay':'Payment method','dt.note':'Note','dt.items':'Line items','dt.seq':'Consecutive','dt.status':'Treasury status',
@@ -890,7 +890,7 @@ en:{
   't.qConverted':'{q} converted into draft {n}','pq.title':'PROFORMA · QUOTE','pq.valid':'Valid until','pq.note':'Terms',
   'pos.title':'Point of Sale','pos.sub':'Quick sales with immediate payment and electronic ticket',
   'pos.search':'Search product…','pos.cart':'Cart','pos.empty':'Empty cart — tap a product to add it',
-  'pos.client':'Client (optional)','pos.walkin':'Walk-in customer','pos.pay':'Payment method','pos.charge':'Charge {n}','pos.cancel':'Clear',
+  'pos.client':'Client (optional)','pos.walkin':'Walk-in customer','pos.pay':'Payment method','pos.charge':'Charge {n}','pos.cancel':'Clear','pos.ivaRate':'VAT {n}%','pos.exento':'exempt',
   'pos.noStock':'Out of stock','pos.needItems':'Add at least one product to the cart.','pos.ok':'Ticket {n} charged · {m}',
   'pos.today':'POS sales today','pos.close':'Close register','pos.closeDone':'Register closed · {n}',
   'pos.byMethod':'Collected by method','pos.history':'Register closing history','pos.count':'{n} tickets','pos.print':'Print ticket','pos.done':'Done',
@@ -905,7 +905,7 @@ en:{
   'gf.new':'New expense','gf.edit':'Edit expense','gf.date':'Date','gf.cat':'Category','gf.supplier':'Supplier','gf.desc':'Description',
   'gf.amount':'Amount (excl. VAT)','gf.iva':'Applies 13% VAT','gf.pay':'Payment method','gf.err':'Fill in the supplier and an amount greater than zero.',
   'gcat.alquiler':'Rent','gcat.servicios':'Utilities','gcat.salarios':'Payroll & salaries','gcat.transporte':'Transport',
-  'gcat.publicidad':'Advertising','gcat.otros':'Other',
+  'gcat.publicidad':'Advertising','gcat.insumos':'Supplies','gcat.otros':'Other',
   't.expSaved':'Expense saved','t.expDeleted':'Expense deleted','del.exp':'Delete expense from {n}?','ga.export':'Export expenses',
   'pg.title':'Payments & receipts','pg.sub':'Record client payments and print receipts','pg.new':'Record payment','pg.count':'{n} receipts',
   'pg.col.rec':'Receipt','pg.col.inv':'Invoice','pg.col.amount':'Payment','pg.col.method':'Method','pg.search':'Receipt or client…',
@@ -1014,7 +1014,16 @@ function hgCfg(){
   return S.company.hg}
 function hgPad(v,l){return String(v||'').replace(/\D/g,'').slice(0,l).padStart(l,'0')}
 function hgMoney(v){return (Math.round((+v||0)*100)/100).toFixed(2)}
-function hgFecha(iso){const d=new Date(iso);return isNaN(d)?'':d.getFullYear()+'-'+hgPad(d.getMonth()+1,2)+'-'+hgPad(d.getDate(),2)+'T'+hgPad(d.getHours(),2)+':'+hgPad(d.getMinutes(),2)+':'+hgPad(d.getSeconds(),2)+'-06:00'}
+/* Código de tarifa IVA del catálogo v4.4 según la tarifa aplicada:
+   01=4 %, 03=1 %, 04=2 %, 07=8 %, 08=13 %. Para tarifas no catalogadas
+   se usa 08 para no romper el XSD (la <Tarifa> sigue declarando el valor real). */
+function hgTarifaCod(rate){return {1:'03',2:'04',4:'01',8:'07',13:'08'}[+rate]||'08'}
+/* Fecha en zona horaria de Costa Rica (UTC-6, sin horario de verano): se compone
+   restando 6 h al instante UTC. Antes se usaban las horas del dispositivo con
+   un sufijo -06:00 fijo: fuera de UTC-6 el instante declarado era erróneo. */
+function hgFecha(iso){const d=new Date(iso);if(isNaN(d))return '';
+  const u=new Date(d.getTime()-6*3600*1000);
+  return u.getUTCFullYear()+'-'+hgPad(u.getUTCMonth()+1,2)+'-'+hgPad(u.getUTCDate(),2)+'T'+hgPad(u.getUTCHours(),2)+':'+hgPad(u.getUTCMinutes(),2)+':'+hgPad(u.getUTCSeconds(),2)+'-06:00'}
 function hgCodSeguridad(){try{const a=new Uint32Array(1);crypto.getRandomValues(a);return String(a[0]%100000000).padStart(8,'0')}catch(e){return String(Math.floor(Math.random()*100000000)).padStart(8,'0')}}
 function hgConsecutivo(tipoCode,seq){const c=hgCfg();return hgPad(c.sucursal,3)+hgPad(c.terminal,5)+tipoCode+hgPad(Math.max(1,+seq||1),10)}
 function hgClave(tipoCode,consec,fechaIso){const d=new Date(fechaIso);if(isNaN(d))return '';
@@ -1062,26 +1071,26 @@ function hgXml(inv){
      NOTA: verificar los nombres exactos de las etiquetas contra el XSD v4.4
      (scripts/xsd_validate_xml.py) antes del go-live. */
   const exo=inv.type!=='TE'?clientExo(inv.clientId):null;
-  let tSG=0,tSE=0,tMG=0,tME=0,tDesc=0,tImp=0,tExo=0;const sinCabys=[];
+  let tSG=0,tSE=0,tMG=0,tME=0,tDesc=0,tImp=0,tExo=0;const impByRate={};const sinCabys=[];
   const lines=(inv.items||[]).map((it,i)=>{
     const p=S.products.find(z=>z.id===it.productId)||{};
     const serv=p.cat==='servicios'||!it.productId;
-    const cant=+it.qty||0,pu=+it.price||0,mt=r2(cant*pu);
+    const cant=+it.qty||0,pu=r2(+it.price||0),mt=r2(cant*pu);
     const desc=r2(mt*((+it.disc||0)/100)),sub=r2(mt-desc);
     const rate=it.ivaRate!=null?+it.ivaRate:(it.iva?IVA_GENERAL:0);
     const grav=rate>0,imp=grav?r2(sub*rate/100):0;
-    const ep=(exo&&it.exo&&grav)?Math.max(0,Math.min(+it.exoPct||exo.pct,rate)):0;
+    const ep=(exo&&it.exo&&grav)?Math.max(0,Math.min(it.exoPct!=null?+it.exoPct:exo.pct,rate)):0;
     const exoAmt=ep>0?r2(sub*ep/100):0;
     const neto=r2(imp-exoAmt);
     if(serv){grav?tSG+=mt:tSE+=mt}else{grav?tMG+=mt:tME+=mt}
-    tDesc+=desc;tImp+=neto;tExo+=exoAmt;
+    tDesc+=desc;tImp+=neto;tExo+=exoAmt;if(grav)impByRate[rate]=(impByRate[rate]||0)+neto;
     if(!it.cabys)sinCabys.push(i+1);
     let s='<LineaDetalle><NumeroLinea>'+(i+1)+'</NumeroLinea><CodigoCABYS>'+hgEsc(it.cabys||'')+'</CodigoCABYS>';
     s+='<Cantidad>'+cant+'</Cantidad><UnidadMedida>'+(HG.unidad[p.unit]||'Unid')+'</UnidadMedida><TipoTransaccion>01</TipoTransaccion>';
     s+='<Detalle>'+hgEsc(it.desc)+'</Detalle><PrecioUnitario>'+hgMoney(pu)+'</PrecioUnitario><MontoTotal>'+hgMoney(mt)+'</MontoTotal>';
     if(desc>0)s+='<Descuento><MontoDescuento>'+hgMoney(desc)+'</MontoDescuento><CodigoDescuento>99</CodigoDescuento><NaturalezaDescuento>Descuento aplicado por el emisor</NaturalezaDescuento></Descuento>';
     s+='<SubTotal>'+hgMoney(sub)+'</SubTotal><BaseImponible>'+hgMoney(sub)+'</BaseImponible>';
-    s+='<Impuesto><Codigo>01</Codigo><CodigoTarifaIVA>'+(grav?'08':'10')+'</CodigoTarifaIVA><Tarifa>'+(grav?rate.toFixed(2):'0')+'</Tarifa><Monto>'+hgMoney(imp)+'</Monto>';
+    s+='<Impuesto><Codigo>01</Codigo><CodigoTarifaIVA>'+(grav?hgTarifaCod(rate):'10')+'</CodigoTarifaIVA><Tarifa>'+(grav?rate.toFixed(2):'0')+'</Tarifa><Monto>'+hgMoney(imp)+'</Monto>';
     if(ep>0)s+='<Exoneracion><TipoExoneracion>'+exo.tipo+'</TipoExoneracion>'
       +'<NumeroExoneracion>'+hgEsc(exo.num)+'</NumeroExoneracion>'
       +'<NombreInstitucionExoneracion>'+exo.inst+'</NombreInstitucionExoneracion>'
@@ -1099,14 +1108,19 @@ function hgXml(inv){
   x+='<TotalMercanciasGravadas>'+hgMoney(tMG)+'</TotalMercanciasGravadas><TotalMercanciasExentas>'+hgMoney(tME)+'</TotalMercanciasExentas>';
   x+='<TotalGravado>'+hgMoney(tG)+'</TotalGravado><TotalExento>'+hgMoney(tE)+'</TotalExento>'+(tExo>0?'<TotalExonerado>'+hgMoney(tExo)+'</TotalExonerado>':'')+'<TotalVenta>'+hgMoney(tV)+'</TotalVenta>';
   x+='<TotalDescuentos>'+hgMoney(tDesc)+'</TotalDescuentos><TotalVentaNeta>'+hgMoney(neta)+'</TotalVentaNeta>';
-  if(tImp>0)x+='<TotalDesgloseImpuesto><Codigo>01</Codigo><CodigoTarifaIVA>08</CodigoTarifaIVA><TotalMontoImpuesto>'+hgMoney(tImp)+'</TotalMontoImpuesto></TotalDesgloseImpuesto>';
+  /* Un TotalDesgloseImpuesto por cada tarifa presente: el código depende de la
+     tarifa (antes todo se agrupaba bajo el código 08 aunque fuera 4 u 8 %). */
+  if(tImp>0)x+=Object.keys(impByRate).sort((a,b)=>a-b).map(k=>'<TotalDesgloseImpuesto><Codigo>01</Codigo><CodigoTarifaIVA>'+hgTarifaCod(k)+'</CodigoTarifaIVA><TotalMontoImpuesto>'+hgMoney(impByRate[k])+'</TotalMontoImpuesto></TotalDesgloseImpuesto>').join('');
   x+='<TotalImpuesto>'+hgMoney(tImp)+'</TotalImpuesto>';
   const mp=HG.medioPago[inv.pay];
   if(mp)x+='<MedioPago><TipoMedioPago>'+mp+'</TipoMedioPago><TotalMedioPago>'+hgMoney(total)+'</TotalMedioPago></MedioPago>';
   x+='<TotalComprobante>'+hgMoney(total)+'</TotalComprobante></ResumenFactura>';
   if(inv.type==='NC'||inv.type==='ND'){
+    /* FechaEmisionIR = fecha del documento REFERENCIADO (no de la NC/ND);
+       se resuelve contra el inventario de comprobantes si existe. */
+    const refInv=inv.ref?(S.invoices||[]).find(z=>z.clave===inv.ref||z.num===inv.ref||z.consecutivo===inv.ref):null;
     x+='<InformacionReferencia><TipoDocIR>01</TipoDocIR>'+(inv.ref?'<Numero>'+hgEsc(inv.ref)+'</Numero>':'');
-    x+='<FechaEmisionIR>'+hgFecha(inv.date)+'</FechaEmisionIR><Codigo>01</Codigo><Razon>'+hgEsc(inv.note||'')+'</Razon></InformacionReferencia>'}
+    x+='<FechaEmisionIR>'+hgFecha(refInv?refInv.date:inv.date)+'</FechaEmisionIR><Codigo>01</Codigo><Razon>'+hgEsc(inv.note||'')+'</Razon></InformacionReferencia>'}
   else if(inv.note)x+='<Otros><OtroTexto>'+hgEsc(inv.note)+'</OtroTexto></Otros>';
   x+='</'+HG.root[inv.type]+'>';
   return {xml:x,clave:clave,consec:consec,sinCabys:sinCabys,total:total}}
@@ -1177,7 +1191,7 @@ function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){
   console.error('save()',e);
   if(!save._err){save._err=1;toast(t('t.saveErr'),'err');setTimeout(()=>{save._err=0},10000)}}}
 function load(){
-  try{const raw=localStorage.getItem(LS_KEY);if(raw){const st=JSON.parse(raw);if(st&&(st.v===2||st.v===3||st.v===4)&&Array.isArray(st.invoices)&&Array.isArray(st.clients)&&Array.isArray(st.products)){
+  try{const raw=localStorage.getItem(LS_KEY);if(raw){const st=JSON.parse(raw);if(st&&(st.v===2||st.v===3||st.v===4)&&st.company&&typeof st.company==='object'&&st.seq&&typeof st.seq==='object'&&Array.isArray(st.invoices)&&Array.isArray(st.clients)&&Array.isArray(st.products)){
     S=migrateState(st);S.lang=S.lang||'es';
     ['quotes','expenses','payments','moves','storeOrders','employees','payrolls','routes','redemptions','subsidies','posClose','received','purchases','trash'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
     if(!S.loyalty)S.loyalty={rate:1000,value:500};
@@ -1188,7 +1202,9 @@ function load(){
     ensureInitialPass(S.users);
     if(S.session&&Date.now()-(S.session.ts||0)>SESSION_TTL)S.session=null;
     purgeTrash();
-    save();return}}}catch(e){}
+    save();return}}}
+  catch(e){/* respaldo de recuperación: el estado dañado se guarda en *_corrupt */
+    try{const bad=localStorage.getItem(LS_KEY);if(bad)localStorage.setItem(LS_KEY+'_corrupt',bad)}catch(e2){}}
   S=seedState();ensureInitialPass(S.users);save();
 }
 /* ---- Corredor de migraciones versionadas (#32): cada paso transforma el estado
@@ -1791,7 +1807,7 @@ function vDashboard(){
   const salesM=S.invoices.filter(i=>mKey(i.date)===mk&&valid(i)).reduce((s,i)=>s+signTotal(i),0);
   const salesP=S.invoices.filter(i=>mKey(i.date)===mkp&&valid(i)).reduce((s,i)=>s+signTotal(i),0);
   const docsM=S.invoices.filter(i=>mKey(i.date)===mk).length;
-  const due=S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito').reduce((s,i)=>s+calcTotals(i.items).total,0);
+  const due=S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito').reduce((s,i)=>s+invoiceBalance(i),0);
   const d90=dAgo(90,0,0);
   const activeC=new Set(S.invoices.filter(i=>i.clientId&&i.date>=d90&&i.status==='aceptada').map(i=>i.clientId)).size;
   const keys=[];for(let k=5;k>=0;k--)keys.push(mKey(new Date(now.getFullYear(),now.getMonth()-k,1).toISOString()));
@@ -1803,13 +1819,13 @@ function vDashboard(){
   const kpis=[
     {l:t('kpi.sales'),v:fmtCRC(salesM),ico:'₡',bg:'linear-gradient(135deg,#23272e,#59636f)',tr:trendTxt,dir:trend>=0?'up':'down',note:t('kpi.vsprev'),sp:spark},
     {l:t('kpi.docs'),v:fmtN(docsM),ico:'≡',bg:'linear-gradient(135deg,#3f4750,#8c96a1)',tr:'FE · TE · NC · ND',dir:'up',note:'',sp:series.map(v=>v/1e6)},
-    {l:t('kpi.due'),v:fmtCRC(due),ico:'✓',bg:'linear-gradient(135deg,#a8842c,#e3c568)',tr:fmtN(S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito').length)+' ',dir:'up',note:t('pay.credito'),sp:[3,4,4,5,6,5,6,7,7,8]},
+    {l:t('kpi.due'),v:fmtCRC(due),ico:'✓',bg:'linear-gradient(135deg,#a8842c,#e3c568)',tr:fmtN(S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito'&&invoiceBalance(i)>0).length)+' ',dir:'up',note:t('pay.credito'),sp:[3,4,4,5,6,5,6,7,7,8]},
     {l:t('kpi.clients'),v:fmtN(activeC),ico:'◎',bg:'linear-gradient(135deg,#55420e,#b8963e)',tr:'▲ '+fmtN(S.clients.length),dir:'up',note:t('cl.title'),sp:[4,5,4,6,5,7,6,8,7,9]}
   ];
   const kpiHTML=kpis.map(k=>'<div class="card kpi"><div class="top"><span class="lbl">'+k.l+'</span><span class="ico" style="background:'+k.bg+'">'+k.ico+'</span></div>'+
     '<div class="val">'+k.v+'</div><div class="foot"><span class="trend '+k.dir+'">'+k.tr+'</span><span class="note">'+k.note+'</span>'+sparkSVG(k.sp,'#c9a227')+'</div></div>').join('');
   const recent=S.invoices.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,7);
-  const recentRows=recent.map(i=>{const tt=calcTotals(i.items).total;const neg=i.type==='NC'||i.type==='ND';
+  const recentRows=recent.map(i=>{const tt=calcTotals(i.items).total;const neg=i.type==='NC';
     return '<tr data-id="'+i.id+'" style="cursor:pointer"><td><b>'+i.num+'</b></td><td>'+typeChip(i.type)+'</td><td>'+esc(clientName(i.clientId))+'</td><td>'+fdateShort(i.date)+'</td>'+
     '<td class="num" style="color:'+(neg?'#b91c1c':'inherit')+'"><b>'+fmtCRC(neg?-tt:tt)+'</b></td><td>'+stBadge(i.status)+(i.sim?' '+simBadge():'')+'</td></tr>'}).join('');
   const low=S.products.filter(p=>p.minStock>0&&p.cat!=='software'&&p.cat!=='servicios'&&p.stock<=p.minStock);
@@ -1901,7 +1917,7 @@ function renderInvRows(){
   const tb=$('#invRows');if(!tb)return;
   $('#invCount').textContent=tf('inv.count',{n:fmtN(list.length)});
   if(!list.length){tb.innerHTML='<tr><td colspan="7"><div class="empty-state">'+t('common.none')+'</div></td></tr>';return}
-  tb.innerHTML=list.map(i=>{const tt=calcTotals(i.items).total;const neg=i.type==='NC'||i.type==='ND';
+  tb.innerHTML=list.map(i=>{const tt=calcTotals(i.items).total;const neg=i.type==='NC';
     const canSend=i.status==='borrador'||i.status==='pendiente'||i.status==='rechazada';
     const canEdit=i.status==='borrador'||i.status==='pendiente';
     const icSz=' style="width:15px;height:15px"';
@@ -2173,7 +2189,7 @@ function openClientForm(id){
     const name=$('#cfName').value.trim(),idNum=$('#cfIdNum').value.trim();
     if(!name||!idNum){toast(t('cf.err'),'err');return}
     /* Duplicados (#31): una misma identificación no puede repetirse */
-    if(S.clients.some(x=>x.idNum===idNum&&(!c0||x.id!==c0.id))){toast(tf('dup.client',{n:idNum}),'err');return}
+    if(S.clients.some(x=>x.idNum===idNum&&(!c0||x.id!==c0.id))){toast(tf('dup.client',{n:esc(idNum)}),'err');return}
     const obj=c0||{id:uid()};
     obj.name=name;obj.idType=$('#cfIdType').value;obj.idNum=idNum;
     obj.email=$('#cfEmail').value.trim();obj.phone=$('#cfPhone').value.trim();
@@ -2261,7 +2277,7 @@ function openProductForm(id){
     const code=$('#pfCode').value.trim(),name=$('#pfName').value.trim(),price=parseFloat($('#pfPrice').value)||0;
     if(!code||!name){toast(t('pf.err'),'err');return}
     /* Duplicados (#31): el código de producto es único */
-    if(S.products.some(x=>x.code===code&&(!p0||x.id!==p0.id))){toast(tf('dup.product',{n:code}),'err');return}
+    if(S.products.some(x=>x.code===code&&(!p0||x.id!==p0.id))){toast(tf('dup.product',{n:esc(code)}),'err');return}
     const obj=p0||{id:uid()};
     obj.code=code;obj.cabys=$('#pfCabys').value.trim();obj.name=name;obj.cat=$('#pfCat').value;obj.price=Math.max(0,price);
     obj.priceMay=Math.max(0,parseFloat($('#pfPriceMay').value)||0);
@@ -2428,10 +2444,12 @@ function vSettings(){
     const show=(txt,ok)=>{m.style.display='block';m.style.color=ok?'#047857':'#b91c1c';m.textContent=txt};
     const rec=S.users.find(x=>x.u===S.session.user);if(!rec)return;
     const cur=$('#seCur').value,nu=$('#seNew').value,rp=$('#seRep').value;
-    if(sha256hex(rec.salt+cur)!==rec.h)return show(t('se.wrongCur'));
+    /* verifyPass soporta usuarios legacy (SHA-256) y PBKDF2; el nuevo hash se
+       guarda con PBKDF2 (antes se degradaba a 1 ronda y PBKDF2 nunca cuadraba). */
+    if(!verifyPass(rec,cur))return show(t('se.wrongCur'));
     if(nu.length<8)return show(t('se.shortPass'));
     if(nu!==rp)return show(t('se.mismatch'));
-    rec.salt=randHex(16);rec.h=sha256hex(rec.salt+nu);save();
+    rec.salt=randHex(16);rec.h=pbkdf2Hex(nu,rec.salt,PBKDF2_ITERS);rec.iters=PBKDF2_ITERS;save();
     $('#seCur').value=$('#seNew').value=$('#seRep').value='';
     show(t('se.passOk'),true);};
   $$('#view [data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
@@ -2441,7 +2459,7 @@ function vSettings(){
   $('#seImport').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;
     const rd=new FileReader();
     rd.onload=()=>{try{const st=JSON.parse(rd.result);
-      if(st&&(st.v===2||st.v===3||st.v===4)&&Array.isArray(st.invoices)&&Array.isArray(st.clients)&&Array.isArray(st.products)){
+      if(st&&(st.v===2||st.v===3||st.v===4)&&st.company&&typeof st.company==='object'&&st.seq&&typeof st.seq==='object'&&Array.isArray(st.invoices)&&Array.isArray(st.clients)&&Array.isArray(st.products)){
         const doImport=()=>{localStorage.setItem(LS_KEY,JSON.stringify(st));toast(t('t.importOk'));setTimeout(()=>location.reload(),600)};
         if(st._meta&&st._meta.companyId&&S.company.id&&st._meta.companyId!==S.company.id)
           askConfirm('<b>'+t('se.impWarn')+'</b><br><small style="color:var(--muted)">'+t('se.impWarn2')+' '+esc(st._meta.companyName||st._meta.companyId)+'</small>',doImport);
@@ -2709,7 +2727,7 @@ function posAdd(pid){
 function renderCart(){
   const box=$('#cartLines');if(!box)return;
   $('#posCartN').textContent=fmtN(CART.length)+' ítem'+(CART.length===1?'':'s');
-  box.innerHTML=CART.length?CART.map((c,i)=>'<div class="cline"><div class="nm">'+esc(c.name)+'<small>'+fmtCRC(c.price)+' · '+(c.iva?'IVA 13%':'exento')+'</small></div>'+
+    box.innerHTML=CART.length?CART.map((c,i)=>'<div class="cline"><div class="nm">'+esc(c.name)+'<small>'+fmtCRC(c.price)+' · '+(c.iva?tf('pos.ivaRate',{n:c.ivaRate||IVA_GENERAL}):t('pos.exento'))+'</small></div>'+
     '<div class="stepper"><button data-d="-1" data-i="'+i+'">−</button><span>'+c.qty+'</span><button data-d="1" data-i="'+i+'">+</button></div>'+
     '<span class="cv">'+fmtCRC(c.qty*c.price)+'</span>'+
     '<button class="abtn danger" data-rm="'+i+'" title="'+t('a.del')+'">'+ic('trash',' style="width:15px;height:15px"')+'</button></div>').join(''):
@@ -2720,7 +2738,7 @@ function renderCart(){
     if(dir>0&&c.stockable){const p=S.products.find(x=>x.id===c.pid);if(p&&c.qty+1>stockAvail(p)){toast(t('pos.noStock'),'err');return}}
     c.qty+=dir;if(c.qty<=0)CART.splice(+b.dataset.i,1);renderCart()});
   box.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{CART.splice(+b.dataset.rm,1);renderCart()});
-  const tt=calcTotals(CART.map(c=>({qty:c.qty,price:c.price,disc:0,iva:c.iva})));
+  const tt=calcTotals(CART.map(c=>({qty:c.qty,price:c.price,disc:0,iva:c.iva,ivaRate:c.ivaRate})));
   $('#posTot').innerHTML='<div class="trow"><span>'+t('ed.subtotal')+'</span><b>'+fmtCRC(tt.sub)+'</b></div>'+
   '<div class="trow"><span>'+t('ed.iva')+'</span><b>'+fmtCRC(tt.iva)+'</b></div>'+
   '<div class="trow grand"><span>'+t('ed.total')+'</span><b>'+fmtCRC(tt.total)+'</b></div>';
@@ -2744,16 +2762,19 @@ function posCharge(){
   $('#posDone').onclick=()=>{closeModal();renderView()};
   $('#posPrint').onclick=()=>{closeModal();renderView();printInvoice(nId)};
 }
+/* Fecha LOCAL YYYY-MM-DD: la porción UTC del ISO cambia de día a partir de las
+   6 p.m. en Costa Rica (UTC-6) y desalineaba "ventas de hoy" y el cierre de caja. */
+function dayKey(iso){const d=new Date(iso);return isNaN(d)?'':d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function posTodayList(){
-  const today=new Date().toISOString().slice(0,10);
-  return S.invoices.filter(i=>i.pos&&i.date.slice(0,10)===today);
+  const today=dayKey(new Date().toISOString());
+  return S.invoices.filter(i=>i.pos&&dayKey(i.date)===today);
 }
 function renderCierre(){
   const body=$('#posTodayBody');if(!body)return;
   const tl=posTodayList();
   const agg={};tl.forEach(i=>{agg[i.pay]=(agg[i.pay]||0)+calcTotals(i.items).total});
   const total=Object.keys(agg).reduce((s,k)=>s+agg[k],0);
-  const closedToday=S.posClose.some(c=>c.day===new Date().toISOString().slice(0,10));
+  const closedToday=S.posClose.some(c=>c.day===dayKey(new Date().toISOString()));
   const rows=Object.keys(agg).length?Object.keys(agg).sort((a,b)=>agg[b]-agg[a]).map(k=>'<div class="hrow"><span class="dot" style="background:var(--cyan)"></span>'+payLabel(k)+'<b>'+fmtCRC(agg[k])+'</b></div>').join(''):'<div class="empty-state">'+t('common.none')+'</div>';
   body.innerHTML='<div class="tiles" style="grid-template-columns:1fr 1fr;display:grid;gap:10px;margin-bottom:12px">'+
    '<div class="tile"><span class="ti" aria-hidden="true" style="background:linear-gradient(135deg,#23272e,#59636f)">≡</span><div><b class="big">'+fmtCRC(total)+'</b><small>'+t('common.total')+'</small></div></div>'+
@@ -2765,7 +2786,7 @@ function renderCierre(){
   hist.innerHTML=S.posClose.length?S.posClose.slice().sort((a,b)=>b.day<a.day?-1:1).map(c=>'<tr><td>'+fdateShort(c.day+'T12:00:00.000Z')+' <span class="sub">'+fdate(c.closedAt,true)+'</span></td><td class="num">'+fmtN(c.count)+'</td><td class="num"><b>'+fmtCRC(c.total)+'</b></td></tr>').join(''):'<tr><td colspan="3"><div class="empty-state">'+t('common.none')+'</div></td></tr>';
 }
 function posCloseDay(){
-  const today=new Date().toISOString().slice(0,10);
+  const today=dayKey(new Date().toISOString());
   if(S.posClose.some(c=>c.day===today)){toast(t('pos.already'),'info');return}
   const tl=posTodayList();
   const agg={};tl.forEach(i=>{agg[i.pay]=(agg[i.pay]||0)+calcTotals(i.items).total});
@@ -2844,7 +2865,7 @@ function openStockAdj(pid){
     const d=nv-p.stock;
     if(d===0){closeModal();return}
     p.stock=nv;moveLog(p.id,'ajuste',Math.abs(d),(d>0?'+':'')+d+' · '+t('iv.m.ajuste'));
-    save();closeModal();toast(tf('iv.adjOk',{p:p.code,d:(d>0?'+':'')+d}));renderView();};
+    save();closeModal();toast(tf('iv.adjOk',{p:esc(p.code),d:(d>0?'+':'')+d}));renderView();};
 }
 function openStockQuick(pid,type){
   const p=S.products.find(x=>x.id===pid);if(!p)return;
@@ -2860,7 +2881,7 @@ function openStockQuick(pid,type){
     if(type==='entrada')p.stock+=q;
     else p.stock=Math.max(0,p.stock-q);
     moveLog(p.id,type,q,ref);
-    save();closeModal();toast((type==='entrada'?'+':'−')+q+' · '+p.code);renderView();};
+    save();closeModal();toast((type==='entrada'?'+':'−')+q+' · '+esc(p.code));renderView();};
 }
 /* ================= Gastos ================= */
 let GA_F={q:'',cat:'all'};
@@ -3170,7 +3191,9 @@ let EC_SEL=null;
 function clientTxns(cid){
   const txns=[];
   S.invoices.forEach(i=>{if(i.clientId!==cid||i.status!=='aceptada')return;
-    if(i.type==='FE'||i.type==='TE'||i.type==='ND')txns.push({date:i.date,ref:i.num,t:'cargo',amt:calcTotals(i.items).total,label:t('type.'+i.type)});
+    /* El contado (efectivo/tarjeta/sinpe) se liquida al cobrar: solo el crédito
+       genera cargo; antes los tiquetes al contado quedaban como deuda eterna. */
+    if(i.pay==='credito'&&i.type!=='NC')txns.push({date:i.date,ref:i.num,t:'cargo',amt:calcTotals(i.items).total,label:t('type.'+i.type)});
     else if(i.type==='NC')txns.push({date:i.date,ref:i.num,t:'abono',amt:calcTotals(i.items).total,label:t('ec.nc')})});
   S.payments.filter(p=>p.clientId===cid).forEach(p=>txns.push({date:p.date,ref:p.num,t:'abono',amt:p.amount,label:p.method==='fidelidad'?t('ec.fidel'):payLabel(p.method)}));
   txns.sort((a,b)=>new Date(a.date)-new Date(b.date));
@@ -3254,7 +3277,7 @@ function vStore(){
   $('#view').innerHTML=
    '<div class="vhead"><h2>'+t('td.title')+'</h2><span class="sub">'+t('td.sub')+'</span>'+
    '<div class="right"><button class="btn btn-primary" id="tdNew">＋ '+t('td.new')+'</button></div></div>'+
-   '<div class="card"><div class="card-head"><h2>'+t('td.preview')+'</h2><span class="sub">'+t('pr.count',{n:fmtN(S.products.length)})+'</span></div>'+
+   '<div class="card"><div class="card-head"><h2>'+t('td.preview')+'</h2><span class="sub">'+tf('pr.count',{n:fmtN(S.products.length)})+'</span></div>'+
     '<div class="store-grid">'+S.products.map((p,ix)=>'<div class="scard"><div class="thumb '+STORE_THUMBS[ix%STORE_THUMBS.length]+'">'+esc((p.name||'?')[0].toUpperCase())+'</div>'+
      '<div class="sbin"><b>'+esc(p.name)+'</b><span class="price">'+fmtCRC(p.price)+'</span>'+stockBadge(p)+'</div></div>').join('')+'</div></div>'+
    '<div class="card" style="margin-top:16px"><div class="card-head"><h2>'+t('td.orders')+'</h2><span class="sub">'+t('td.st.nuevo')+': '+newN+'</span></div>'+
@@ -3511,7 +3534,7 @@ function vRoutes(){
     const r=S.routes.find(x=>x.id===b.dataset.id);if(!r)return;
     if(b.dataset.act==='start'){r.status='enruta';save();renderView()}
     else if(b.dataset.act==='complete'){r.status='completada';save();renderView()}
-    else if(b.dataset.act==='del')askConfirm('<b>'+tf('del.route',{n:r.name})+'</b>',()=>{
+    else if(b.dataset.act==='del')askConfirm('<b>'+tf('del.route',{n:esc(r.name)})+'</b>',()=>{
       S.routes=S.routes.filter(x=>x.id!==r.id);save();toast(t('t.routeDeleted'));renderView();});
     else if(b.dataset.act==='okStop'||b.dataset.act==='failStop'){
       const s=r.stops[+b.dataset.s];s.status=b.dataset.act==='okStop'?'entregado':'fallido';
@@ -3550,8 +3573,9 @@ function openRouteForm(){
     if(!tmp.stops.length){toast(t('rt.err.stops'),'err');return}
     const r={id:uid(),num:'RUT-'+String(S.routes.length+1).padStart(4,'0'),name:tmp.name,driver:tmp.driver,vehicle:tmp.vehicle,
       date:new Date($('#rtDate').value+'T08:00:00').toISOString(),status:'planificada',
-      stops:tmp.stops.map(ivId=>({clientId:S.invoices.find(i=>i.id===ivId).clientId,invoiceId:ivId,status:'pendiente'}))};
-    S.routes.push(r);save();closeModal();toast(tf('t.routeSaved',{n:r.name}));renderView();};
+      /* guard: una parada apuntando a una factura eliminada no debe romper el guardado */
+      stops:tmp.stops.map(ivId=>{const iv=S.invoices.find(i=>i.id===ivId);return iv?{clientId:iv.clientId,invoiceId:ivId,status:'pendiente'}:null}).filter(Boolean)};
+    S.routes.push(r);save();closeModal();toast(tf('t.routeSaved',{n:esc(r.name)}));renderView();};
 }
 /* ================= Fidelidad ================= */
 function vLoyalty(){
@@ -3564,7 +3588,7 @@ function vLoyalty(){
   const icSz=' style="width:15px;height:15px"';
   $('#view').innerHTML=
    '<div class="vhead"><h2>'+t('fd.title')+'</h2><span class="sub">'+t('fd.sub')+'</span></div>'+
-   '<div class="card"><div class="card-head"><h2>'+t('fd.how',{r:fmtN(rate),v:fmtN(value)})+'</h2></div>'+
+   '<div class="card"><div class="card-head"><h2>'+tf('fd.how',{r:fmtN(rate),v:fmtN(value)})+'</h2></div>'+
    '<div class="fgrid"><div class="f"><label>'+t('fd.rate')+'</label><input id="fdRate" type="number" min="1" step="1" value="'+rate+'"></div>'+
    '<div class="f"><label>'+t('fd.value')+'</label><input id="fdValue" type="number" min="1" step="1" value="'+value+'"></div></div>'+
    '<div style="margin-top:12px;text-align:right"><button class="btn btn-primary btn-sm" id="fdCfgSave">'+t('fd.saveCfg')+'</button></div></div>'+
@@ -3626,7 +3650,7 @@ function vSubsidies(){
     '<button class="abtn danger" data-act="del" data-id="'+x.id+'" title="'+t('a.del')+'">'+ic('trash',icSz)+'</button></td></tr>').join(''):
    '<tr><td colspan="6"><div class="empty-state">'+t('common.none')+'</div></td></tr>')+
    '</tbody></table></div>'+
-   '<div class="card" style="margin-top:16px"><div class="card-head"><h2>'+t('sb.title')+'</h2></div><p style="font-size:.84rem;color:var(--slate-700)">'+t('sb.sub')+'</p><p style="margin-top:6px;font-size:.78rem;color:var(--soft)">'+t('sb.applied',{n:t('sb.target.global'),p:'10'})+'</p></div>'+
+   '<div class="card" style="margin-top:16px"><div class="card-head"><h2>'+t('sb.title')+'</h2></div><p style="font-size:.84rem;color:var(--slate-700)">'+t('sb.sub')+'</p><p style="margin-top:6px;font-size:.78rem;color:var(--soft)">'+tf('sb.applied',{n:t('sb.target.global'),p:'10'})+'</p></div>'+
    foot();
   $('#sbNew').onclick=()=>openSubsidyForm(null);
   $('#view tbody').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;

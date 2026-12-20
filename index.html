@@ -485,8 +485,8 @@ td.actions{display:flex;gap:6px;align-items:center}
 
 <script>
 /* branding (#39) + hash de build (#38), inyectados por build_html.py */
-window.BRANDING={"product": "FacturaPro", "productHtml": "Factura<span>Pro</span>", "vendor": "Design Soft S.A.", "version": "5.4.0", "accent": "#c9a227", "title": "FacturaPro · Sistema de facturación"};
-window.BUILD_HASH="fd0e0b2";
+window.BRANDING={"product": "FacturaPro", "productHtml": "Factura<span>Pro</span>", "vendor": "Design Soft S.A.", "version": "5.4.6", "accent": "#c9a227", "title": "FacturaPro · Sistema de facturación"};
+window.BUILD_HASH="5d289c8";
 const I18N = {
 es:{
   'nav.group.main':'Principal','nav.group.system':'Sistema','nav.group.modules':'Módulos',
@@ -505,9 +505,9 @@ es:{
   'login.forgotBody':'Se restablecerá la contraseña del usuario <b>admin</b> a <b>admin</b>. Tus datos (clientes, facturas, productos) se conservan. ¿Continuar?',
   'login.forgotOk':'Contraseña restablecida: entra con <b>admin / admin</b>',
   'login.working':'Verificando…','login.hint':'Usuario inicial: admin. Cambia la contraseña en Ajustes → Seguridad después del primer ingreso.',
-  'login.modules':'Módulos del sistema','login.foot':'© 2026 Design Soft S.A. · Sin conexión real con Hacienda · v5.4.4',
+  'login.modules':'Módulos del sistema','login.foot':'© 2026 Design Soft S.A. · Sin conexión real con Hacienda · v5.4.6',
   't.welcome':'¡Hola, {n}!',
-  'pos.stock':'Stock','iv.adjNote':'Se registrará un movimiento de inventario tipo "ajuste" con la diferencia entre el stock actual y el conteo físico.','sim.badge':'SIMULADO','sim.tip':'Envío simulado: la integración real con ATV/Hacienda no está conectada; la respuesta no proviene de Hacienda.','t.saveErr':'No se pudo guardar: almacenamiento lleno. Descarga un respaldo (Ajustes → Datos) y libera espacio.','t.sessionExpired':'Sesión expirada. Ingresa nuevamente.','t.idleLock':'Sesión cerrada por inactividad.','t.lockWait':'Demasiados intentos. Espera {n} s.','t.savedFile':'Archivo guardado en Descargas','t.pwChanged':'Contraseña actualizada','setup.title':'Primer uso','setup.sub':'Define la contraseña del usuario administrador (mínimo 8 caracteres). La credencial de fábrica es admin/admin.','setup.pass':'Nueva contraseña','setup.rep':'Confirmar contraseña','setup.err':'Deben coincidir y tener al menos 8 caracteres.','setup.btn':'Crear contraseña y entrar','must.title':'Cambia tu contraseña','must.sub':'Por seguridad debes definir una nueva contraseña antes de continuar.','must.btn':'Guardar contraseña','del.invBlocked':'No se puede eliminar: tiene {pays} recibo(s) y {stops} parada(s) de ruta vinculadas. Elimínalos primero.','pf.ivaRate':'Tarifa IVA','pf.iva0':'Exento (0%)',
+  'pos.stock':'Stock','iv.adjNote':'Se registrará un movimiento de inventario tipo "ajuste" con la diferencia entre el stock actual y el conteo físico.','sim.badge':'SIMULADO','sim.tip':'Envío simulado: la integración real con ATV/Hacienda no está conectada; la respuesta no proviene de Hacienda.','t.saveErr':'No se pudo guardar: almacenamiento lleno. Descarga un respaldo (Ajustes → Datos) y libera espacio.','t.sessionExpired':'Sesión expirada. Ingresa nuevamente.','t.idleLock':'Sesión cerrada por inactividad.','t.lockWait':'Demasiados intentos. Espera {n} s.','t.savedFile':'Archivo guardado en Descargas','t.pwChanged':'Contraseña actualizada','setup.title':'Primer uso','setup.sub':'Define la contraseña del usuario administrador (mínimo 8 caracteres). La credencial de fábrica es admin/admin.','setup.pass':'Nueva contraseña','setup.rep':'Confirmar contraseña','setup.err':'Deben coincidir y tener al menos 8 caracteres.','setup.btn':'Crear contraseña y entrar','must.title':'Cambia tu contraseña','must.sub':'Por seguridad debes definir una nueva contraseña antes de continuar.','must.btn':'Guardar contraseña','del.invBlocked':'No se puede eliminar: tiene {pays} recibo(s) y {stops} parada(s) de ruta vinculadas. Elimínalos primero.','inv.lockedEdit':'No se puede editar una factura aceptada o enviada a Hacienda.','pf.ivaRate':'Tarifa IVA','pf.iva0':'Exento (0%)',
   'a.view':'Ver detalle','a.edit':'Editar','a.send':'Enviar a Hacienda','a.resend':'Reenviar a Hacienda','a.del':'Eliminar','a.print':'Imprimir',
   'common.save':'Guardar','common.cancel':'Cancelar','common.close':'Cerrar','common.confirm':'Confirmar',
   'common.print':'Imprimir','common.export':'Exportar CSV','common.all':'Todos','common.client':'Cliente',
@@ -661,7 +661,7 @@ es:{
   'pf.inv':'Factura pendiente','pf.choose':'Selecciona una factura con saldo…','pf.amount':'Monto del abono','pf.method':'Método de pago',
   'pf.note':'Nota','pf.err':'Selecciona una factura e ingresa un monto mayor a cero.','pf.over':'El monto supera el saldo pendiente ({n}).',
   'pf.balance':'Saldo','t.paySaved':'Recibo {n} registrado','t.payDeleted':'Recibo eliminado','del.pay':'¿Eliminar el recibo {n}?',
-  'pg.print':'Imprimir recibo','pg.due':'Saldo total por cobrar','pg.client':'Cliente',
+  'pg.print':'Imprimir recibo','pg.due':'Saldo total por cobrar','pg.client':'Cliente','pg.noDue':'No hay facturas con saldo pendiente.',
   'rc.title':'RECIBO DE PAGO','rc.received':'Recibí de','rc.concept':'Concepto · factura','rc.amount':'Monto recibido','rc.method':'Método de pago',
   'rc.saldo':'Saldo pendiente después de este pago',
   'ec.title':'Estado de cuenta','ec.sub':'Saldos y movimientos por cliente','ec.select':'Selecciona cliente…',
@@ -676,7 +676,7 @@ es:{
   'td.convert':'Convertir en factura','td.confirm':'Confirmar pedido','td.cancelOrd':'Cancelar pedido','td.view':'Ver pedido',
   'td.search':'Buscar pedido o cliente…','t.orderSaved':'Pedido {n} guardado','t.orderDeleted':'Pedido eliminado',
   'del.order':'¿Eliminar el pedido {n}?','t.orderConfirmed':'Pedido {n} confirmado','t.orderCancelled':'Pedido {n} cancelado',
-  't.orderConverted':'Pedido convertido en borrador {n}','of.new':'Nuevo pedido web','of.edit':'Editar pedido {n}',
+  't.orderConverted':'Pedido convertido en borrador {n}','of.new':'Nuevo pedido web','of.edit':'Editar pedido {n}','td.noProducts':'El pedido ya no tiene productos vigentes en el catálogo.',
   'of.name':'Nombre del cliente','of.email':'Correo','of.phone':'Teléfono','of.delivery':'Entrega','of.items':'Productos',
   'of.note':'Nota del pedido','of.err':'Completa el nombre y agrega al menos un producto.',
   'td.pickClient':'Cliente para la factura','td.pickHint':'Sugerido por el correo del pedido. También podés cambiarlo por otro existente.',
@@ -756,9 +756,9 @@ en:{
   'login.forgotBody':'The password of user <b>admin</b> will be reset to <b>admin</b>. Your data (clients, invoices, products) is kept. Continue?',
   'login.forgotOk':'Password reset: sign in with <b>admin / admin</b>',
   'login.working':'Verifying…','login.hint':'Initial user: admin. Change the password in Settings → Security after your first sign-in.',
-  'login.modules':'System modules','login.foot':'© 2026 Design Soft S.A. · No real connection to Costa Rican Treasury · v5.4.4',
+  'login.modules':'System modules','login.foot':'© 2026 Design Soft S.A. · No real connection to Costa Rican Treasury · v5.4.6',
   't.welcome':'Hi, {n}!',
-  'pos.stock':'Stock','iv.adjNote':'A stock adjustment movement will be recorded with the difference between current and counted stock.','sim.badge':'SIMULATED','sim.tip':'Simulated submission: the real ATV/Hacienda integration is not connected; the response does not come from Hacienda.','t.saveErr':'Could not save: storage full. Download a backup (Settings → Data) and free space.','t.sessionExpired':'Session expired. Please sign in again.','t.idleLock':'Session closed due to inactivity.','t.lockWait':'Too many attempts. Wait {n} s.','t.savedFile':'File saved to Downloads','t.pwChanged':'Password updated','setup.title':'First run','setup.sub':'Set the administrator password (at least 8 characters). The factory credential is admin/admin.','setup.pass':'New password','setup.rep':'Confirm password','setup.err':'They must match and be at least 8 characters long.','setup.btn':'Create password and sign in','must.title':'Change your password','must.sub':'For security, you must set a new password before continuing.','must.btn':'Save password','del.invBlocked':'Cannot delete: it has {pays} receipt(s) and {stops} route stop(s) linked. Delete them first.','pf.ivaRate':'VAT rate','pf.iva0':'Exempt (0%)',
+  'pos.stock':'Stock','iv.adjNote':'A stock adjustment movement will be recorded with the difference between current and counted stock.','sim.badge':'SIMULATED','sim.tip':'Simulated submission: the real ATV/Hacienda integration is not connected; the response does not come from Hacienda.','t.saveErr':'Could not save: storage full. Download a backup (Settings → Data) and free space.','t.sessionExpired':'Session expired. Please sign in again.','t.idleLock':'Session closed due to inactivity.','t.lockWait':'Too many attempts. Wait {n} s.','t.savedFile':'File saved to Downloads','t.pwChanged':'Password updated','setup.title':'First run','setup.sub':'Set the administrator password (at least 8 characters). The factory credential is admin/admin.','setup.pass':'New password','setup.rep':'Confirm password','setup.err':'They must match and be at least 8 characters long.','setup.btn':'Create password and sign in','must.title':'Change your password','must.sub':'For security, you must set a new password before continuing.','must.btn':'Save password','del.invBlocked':'Cannot delete: it has {pays} receipt(s) and {stops} route stop(s) linked. Delete them first.','inv.lockedEdit':'Accepted or submitted documents cannot be edited.','pf.ivaRate':'VAT rate','pf.iva0':'Exempt (0%)',
   'a.view':'View detail','a.edit':'Edit','a.send':'Send to Treasury','a.resend':'Resend to Treasury','a.del':'Delete','a.print':'Print',
   'common.save':'Save','common.cancel':'Cancel','common.close':'Close','common.confirm':'Confirm',
   'common.print':'Print','common.export':'Export CSV','common.all':'All','common.client':'Client',
@@ -912,7 +912,7 @@ en:{
   'pf.inv':'Pending invoice','pf.choose':'Select an invoice with balance…','pf.amount':'Payment amount','pf.method':'Payment method',
   'pf.note':'Note','pf.err':'Select an invoice and enter an amount greater than zero.','pf.over':'The amount exceeds the pending balance ({n}).',
   'pf.balance':'Balance','t.paySaved':'Receipt {n} recorded','t.payDeleted':'Receipt deleted','del.pay':'Delete receipt {n}?',
-  'pg.print':'Print receipt','pg.due':'Total receivable balance','pg.client':'Client',
+  'pg.print':'Print receipt','pg.due':'Total receivable balance','pg.client':'Client','pg.noDue':'There are no invoices with an outstanding balance.',
   'rc.title':'PAYMENT RECEIPT','rc.received':'Received from','rc.concept':'Concept · invoice','rc.amount':'Amount received','rc.method':'Payment method',
   'rc.saldo':'Pending balance after this payment',
   'ec.title':'Account statement','ec.sub':'Balances and movements per client','ec.select':'Select client…',
@@ -927,7 +927,7 @@ en:{
   'td.convert':'Convert to invoice','td.confirm':'Confirm order','td.cancelOrd':'Cancel order','td.view':'View order',
   'td.search':'Search order or client…','t.orderSaved':'Order {n} saved','t.orderDeleted':'Order deleted',
   'del.order':'Delete order {n}?','t.orderConfirmed':'Order {n} confirmed','t.orderCancelled':'Order {n} cancelled',
-  't.orderConverted':'Order converted into draft {n}','of.new':'New web order','of.edit':'Edit order {n}',
+  't.orderConverted':'Order converted into draft {n}','of.new':'New web order','of.edit':'Edit order {n}','td.noProducts':'The order has no products still present in the catalog.',
   'of.name':'Client name','of.email':'Email','of.phone':'Phone','of.delivery':'Delivery','of.items':'Products',
   'of.note':'Order note','of.err':'Fill in the name and add at least one product.',
   'td.pickClient':'Client for the invoice','td.pickHint':'Suggested from the order email. You can also pick another existing one.',
@@ -1413,9 +1413,9 @@ function stBadge(st){const m={aceptada:['ok',t('st.aceptada')],pendiente:['warn'
   const c=m[st]||['info',st];return '<span class="st '+c[0]+'"><i></i>'+c[1]+'</span>'}
 function simBadge(){return '<span class="st warn" title="'+t('sim.tip')+'"><i></i>'+t('sim.badge')+'</span>'}
 function typeChip(tp){return '<span class="chip '+tp+'" title="'+esc(t('type.'+tp))+'">'+tp+'</span>'}
-function payLabel(p){return t('pay.'+p)||p}
+function payLabel(p){const k='pay.'+p,x=t(k);return x!==k?x:p}
 function unitLabel(u){const k='unit.'+u;return t(k)&&t(k)!==k?t(k):(u||'unid')}
-function catLabel(c){return t('cat.'+c)||c}
+function catLabel(c){const k='cat.'+c,x=t(k);return x!==k?x:c}
 function stockBadge(p){if(p.minStock<=0||p.cat==='software'||p.cat==='servicios')return '<span class="stock zero">—</span>';
   if(p.stock<=0)return '<span class="stock zero">'+t('pr.out')+'</span>';
   if(p.stock<=p.minStock)return '<span class="stock low">'+fmtN(p.stock)+'</span>';
@@ -1807,7 +1807,7 @@ function vDashboard(){
   const salesM=S.invoices.filter(i=>mKey(i.date)===mk&&valid(i)).reduce((s,i)=>s+signTotal(i),0);
   const salesP=S.invoices.filter(i=>mKey(i.date)===mkp&&valid(i)).reduce((s,i)=>s+signTotal(i),0);
   const docsM=S.invoices.filter(i=>mKey(i.date)===mk).length;
-  const due=S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito').reduce((s,i)=>s+invoiceBalance(i),0);
+  const due=dueInvoices().reduce((s,i)=>s+invoiceBalance(i),0);
   const d90=dAgo(90,0,0);
   const activeC=new Set(S.invoices.filter(i=>i.clientId&&i.date>=d90&&i.status==='aceptada').map(i=>i.clientId)).size;
   const keys=[];for(let k=5;k>=0;k--)keys.push(mKey(new Date(now.getFullYear(),now.getMonth()-k,1).toISOString()));
@@ -1819,7 +1819,7 @@ function vDashboard(){
   const kpis=[
     {l:t('kpi.sales'),v:fmtCRC(salesM),ico:'₡',bg:'linear-gradient(135deg,#23272e,#59636f)',tr:trendTxt,dir:trend>=0?'up':'down',note:t('kpi.vsprev'),sp:spark},
     {l:t('kpi.docs'),v:fmtN(docsM),ico:'≡',bg:'linear-gradient(135deg,#3f4750,#8c96a1)',tr:'FE · TE · NC · ND',dir:'up',note:'',sp:series.map(v=>v/1e6)},
-    {l:t('kpi.due'),v:fmtCRC(due),ico:'✓',bg:'linear-gradient(135deg,#a8842c,#e3c568)',tr:fmtN(S.invoices.filter(i=>i.status==='aceptada'&&i.pay==='credito'&&invoiceBalance(i)>0).length)+' ',dir:'up',note:t('pay.credito'),sp:[3,4,4,5,6,5,6,7,7,8]},
+    {l:t('kpi.due'),v:fmtCRC(due),ico:'✓',bg:'linear-gradient(135deg,#a8842c,#e3c568)',tr:fmtN(dueInvoices().length)+' ',dir:'up',note:t('pay.credito'),sp:[3,4,4,5,6,5,6,7,7,8]},
     {l:t('kpi.clients'),v:fmtN(activeC),ico:'◎',bg:'linear-gradient(135deg,#55420e,#b8963e)',tr:'▲ '+fmtN(S.clients.length),dir:'up',note:t('cl.title'),sp:[4,5,4,6,5,7,6,8,7,9]}
   ];
   const kpiHTML=kpis.map(k=>'<div class="card kpi"><div class="top"><span class="lbl">'+k.l+'</span><span class="ico" style="background:'+k.bg+'">'+k.ico+'</span></div>'+
@@ -1932,7 +1932,7 @@ function exportInvoicesCSV(){
   const rows=[['Consecutivo','Tipo','Fecha','Cliente','Cedula','Estado','Pago','Subtotal','IVA','Exonerado','Total']];
   filteredInvoices().forEach(i=>{const tt=calcTotals(i.items);
     rows.push([i.num,i.type,fdate(i.date,false),clientName(i.clientId),(S.clients.find(c=>c.id===i.clientId)||{}).idNum||'',t('st.'+i.status),payLabel(i.pay),Math.round(tt.sub),Math.round(tt.iva),Math.round(tt.exo||0),Math.round(signTotal(i))])});
-  download('facturas_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+  download('facturas_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
   toast(t('rp.exported'));
 }
 /* ---- Editor ---- */
@@ -2103,7 +2103,7 @@ function openDetail(id){
   (canSend?'<button class="btn btn-primary" id="dtSend">'+(inv.status==='rechazada'?t('dt.resend'):t('dt.send'))+'</button>':'')+
   '<button class="btn btn-ghost" onclick="closeModal()">'+t('common.close')+'</button></div>');
   $('#dtPrint').onclick=()=>printInvoice(id);
-  $('#dtEdit2').onclick=()=>{if(canSend||inv.status==='borrador')openEditor(id);else toast(t('mod.lockedMsg'),'info')};
+  $('#dtEdit2').onclick=()=>{if(canSend||inv.status==='borrador')openEditor(id);else toast(t('inv.lockedEdit'),'info')};
   $('#dtHg').onclick=()=>hgModal(id);
   if(canSend)$('#dtSend').onclick=()=>sendToHacienda(id);
 }
@@ -2352,13 +2352,13 @@ function exportClientsCSV(){
   const rows=[['Nombre','Tipo cedula','Numero cedula','Email','Telefono','Ciudad','Direccion','Facturas','Facturado']];
   S.clients.forEach(c=>{const st=stats[c.id]||{c:0,r:0};
     rows.push([c.name,c.idType==='juridica'?'Juridica':'Fisica',c.idNum||'',c.email||'',c.phone||'',c.city||'',c.addr||'',st.c,Math.round(st.r)])});
-  download('clientes_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+  download('clientes_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
   toast(t('rp.exported'));
 }
 function exportProductsCSV(){
   const rows=[['Codigo','Nombre','Categoria','Precio','IVA','Stock','Minimo','Unidad']];
   S.products.forEach(p=>rows.push([p.code,p.name,catLabel(p.cat),p.price,p.iva?'SI':'NO',p.stock,p.minStock,unitLabel(p.unit)]));
-  download('productos_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+  download('productos_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
   toast(t('rp.exported'));
 }
 function exportSummaryCSV(keys){
@@ -2366,7 +2366,7 @@ function exportSummaryCSV(keys){
   const rows=[['Mes','Comprobantes','Ventas']];
   keys.forEach(k=>{const invs=S.invoices.filter(i=>mKey(i.date)===k&&valid(i));
     rows.push([k,invs.length,Math.round(invs.reduce((s,i)=>s+signTotal(i),0))])});
-  download('resumen_mensual_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+  download('resumen_mensual_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
   toast(t('rp.exported'));
 }
 /* ================= Configuración ================= */
@@ -2478,7 +2478,7 @@ function backupState(){
   const meta={app:BRAND.product,version:BRAND.version,build:BUILD,schema:S.v||4,
     companyId:S.company.id,companyName:S.company.name,exportedAt:new Date().toISOString()};
   S.lastBackupAt=new Date().toISOString();save();
-  download('FacturaPro_backup_'+new Date().toISOString().slice(0,10)+'.json',
+  download('FacturaPro_backup_'+dayKey(new Date().toISOString())+'.json',
     JSON.stringify(Object.assign({_meta:meta},S),null,2),'application/json');
   toast(t('rp.exported'))}
 /* Outbox (#24): exporta los comprobantes con envío pendiente para el CLI */
@@ -2488,7 +2488,7 @@ function exportOutbox(){
   const items=pend.map(inv=>{const res=hgXml(inv);
     return {num:inv.num,type:inv.type,clave:res.clave,consecutivo:res.consec,fecha:hgFecha(inv.date),
       payload:JSON.parse(hgPayload(inv,res))}});
-  download('FacturaPro_outbox_'+new Date().toISOString().slice(0,10)+'.json',
+  download('FacturaPro_outbox_'+dayKey(new Date().toISOString())+'.json',
     JSON.stringify({generado:new Date().toISOString(),ambiente:hgCfg().env,comprobantes:items},null,1),'application/json');
   toast(tf('ob.exported',{n:fmtN(items.length)}))}
 /* Papelera UI (#30): restaurar o vaciar */
@@ -2962,7 +2962,7 @@ function exportExpensesCSV(){
   const rows=[['Fecha','Categoria','Proveedor','Descripcion','Monto','IVA','Total','Metodo']];
   S.expenses.slice().sort((a,b)=>new Date(a.date)-new Date(b.date)).forEach(x=>
     rows.push([x.date.slice(0,10),t('gcat.'+x.cat),x.supplier,x.desc,Math.round(x.amount),x.iva?'SI':'NO',Math.round(x.amount*(x.iva?1.13:1)),payLabel(x.method)]));
-  download('gastos_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+  download('gastos_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
   toast(t('rp.exported'));
 }
 /* ================= Compras con costo (#27) =================
@@ -3009,7 +3009,7 @@ function openPurchaseForm(){
   '<div class="mbody">'+
    '<div class="fgrid">'+
     '<div class="f"><label>'+t('gf.supplier')+'</label><input id="pcSup" maxlength="80"></div>'+
-    '<div class="f"><label>'+t('common.date')+'</label><input id="pcDate" type="date" value="'+new Date().toISOString().slice(0,10)+'"></div>'+
+    '<div class="f"><label>'+t('common.date')+'</label><input id="pcDate" type="date" value="'+dayKey(new Date().toISOString())+'"></div>'+
    '</div>'+
    '<div id="pcLines" style="margin-top:12px"></div>'+
    '<button class="btn btn-ghost btn-sm" id="pcAdd" style="margin-top:8px">＋ '+t('pc.addLine')+'</button>'+
@@ -3092,7 +3092,7 @@ function openReceivedForm(){
    '<div class="f full"><label>'+t('rcv.clave')+'</label><input id="rvClave" maxlength="50" placeholder="506101126..." style="font-family:monospace"></div>'+
    '<div class="f"><label>'+t('rcv.emisor')+'</label><input id="rvEmisor" maxlength="80"></div>'+
    '<div class="f"><label>'+t('cf.idNum')+'</label><input id="rvId" maxlength="20"></div>'+
-   '<div class="f"><label>'+t('common.date')+'</label><input id="rvDate" type="date" value="'+new Date().toISOString().slice(0,10)+'"></div>'+
+   '<div class="f"><label>'+t('common.date')+'</label><input id="rvDate" type="date" value="'+dayKey(new Date().toISOString())+'"></div>'+
    '<div class="f"><label>'+t('common.total')+'</label><input id="rvTotal" type="number" min="0" step="any"></div>'+
    '<div class="f"><label>IVA</label><input id="rvIva" type="number" min="0" step="any"></div>'+
    '<div class="f full"><label>'+t('dt.note')+'</label><input id="rvNote" maxlength="120"></div>'+
@@ -3144,7 +3144,7 @@ function vPayments(){
 }
 function openPaymentForm(){
   const due=dueInvoices();
-  if(!due.length){toast(t('pg.noDue')||t('ec.zero'),'info');return}
+  if(!due.length){toast(t('pg.noDue'),'info');return}
   openModal(mHead('<span>'+t('pg.new')+'</span>')+
   '<div class="mbody">'+
    '<div class="f"><label>'+t('pf.inv')+'</label><select id="pyInv"><option value="">'+t('pf.choose')+'</option>'+
@@ -3381,7 +3381,8 @@ function convertOrder(id){
       S.clients.push(nc);cid=nc.id;
     }
     const items=o.items.map(it=>{const p=S.products.find(x=>x.id===it.productId);
-      return {productId:p.id,desc:p.name,qty:it.qty,price:p.price,disc:0,iva:p.iva,ivaRate:p.ivaRate!=null?+p.ivaRate:(p.iva?IVA_GENERAL:0),cabys:p.cabys||''}});
+      return p?{productId:p.id,desc:p.name,qty:it.qty,price:p.price,disc:0,iva:p.iva,ivaRate:p.ivaRate!=null?+p.ivaRate:(p.iva?IVA_GENERAL:0),cabys:p.cabys||''}:null}).filter(Boolean);
+    if(!items.length){toast(t('td.noProducts'),'err');return}
     const inv={id:uid(),type:'FE',clientId:cid,date:new Date().toISOString(),items:items,pay:'credito',
       note:'Pedido '+o.num,status:'borrador',stockApplied:false};
     S.seq.FE=(S.seq.FE||0)+1;inv.num='FE-'+String(S.seq.FE).padStart(6,'0');
@@ -3550,7 +3551,7 @@ function openRouteForm(){
     '<div class="f"><label>'+t('rt.namePh')+'</label><input id="rtName" maxlength="60" placeholder="'+t('rt.namePh')+'"></div>'+
     '<div class="f"><label>'+t('rt.col.driver')+'</label><input id="rtDriver" maxlength="60"></div>'+
     '<div class="f"><label>'+t('rt.col.vehicle')+'</label><input id="rtVeh" maxlength="20" placeholder="MSJ-1234"></div>'+
-    '<div class="f"><label>'+t('rt.col.date')+'</label><input id="rtDate" type="date" value="'+new Date().toISOString().slice(0,10)+'"></div>'+
+    '<div class="f"><label>'+t('rt.col.date')+'</label><input id="rtDate" type="date" value="'+dayKey(new Date().toISOString())+'"></div>'+
    '</div>'+
    '<div class="card-head" style="margin:16px 0 10px"><h2>'+t('rt.addStop')+'</h2></div>'+
    '<div class="f"><select id="rtStopSel"><option value="">'+(avail.length?t('rt.chooseInv'):t('rt.noInv'))+'</option>'+
@@ -3559,7 +3560,7 @@ function openRouteForm(){
    '<div id="rtStopList" class="stops" style="margin-top:12px"></div></div>'+
   '<div class="mfoot"><button class="btn btn-ghost" onclick="closeModal()">'+t('common.cancel')+'</button>'+
   '<button class="btn btn-primary" id="rtSave">'+t('common.save')+'</button></div>','md');
-  const tmp={name:'',driver:'',vehicle:'',date:new Date().toISOString().slice(0,10),stops:[]};
+  const tmp={name:'',driver:'',vehicle:'',date:dayKey(new Date().toISOString()),stops:[]};
   const renderStops=()=>{
     $('#rtStopList').innerHTML=tmp.stops.map((ivId,ix)=>{const inv=S.invoices.find(i=>i.id===ivId);
       return '<div class="stop"><span class="sn">'+(ix+1)+'</span><div class="inf"><b>'+esc(clientName(inv.clientId))+'</b><small>'+inv.num+' · '+esc((S.clients.find(c=>c.id===inv.clientId)||{}).addr||'')+'</small></div>'+
@@ -3749,7 +3750,7 @@ function vAccounting(){
   $('#cnExport').onclick=()=>{
     const rows=[['Asiento','Fecha','Referencia','Cuenta','Debe','Haber']];
     jr.forEach(e=>rows.push([e.num,e.date.slice(0,10),e.ref,e.acc,Math.round(e.d),Math.round(e.h)]));
-    download('asientos_contables_'+new Date().toISOString().slice(0,10)+'.csv',toCSV(rows));
+    download('asientos_contables_'+dayKey(new Date().toISOString())+'.csv',toCSV(rows));
     toast(t('rp.exported'));};
 }
 /* ================= POSMOVI AI ================= */

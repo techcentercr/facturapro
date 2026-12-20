@@ -2,6 +2,36 @@
 
 Formato basado en Keep a Changelog; versionado SemVer.
 
+## [5.4.6] — 2026-12-20
+
+Integra las correcciones de la revisión de errores aplicada a la línea
+v5.2.0-pro. Los hallazgos que esta rama ya tenía resueltos de otro modo
+(impresión nativa por `FacturaProAndroid`, listas que re-renderizan solo
+filas con `renderXxxRows` para no perder el foco al buscar, nota propia en
+el ajuste de inventario, validación de import y estado v4 con migraciones)
+se mantienen sin cambios; se porteó lo que faltaba:
+
+### Corregido
+- **KPI «Por cobrar»**: calcula con `dueInvoices()+invoiceBalance()` (solo FE
+  aceptadas con cliente y saldo pendiente); ahora coincide con el tile de
+  la vista Pagos.
+- **Mensaje sin saldos**: clave nueva `pg.noDue` (ES/EN); registrar un pago
+  sin facturas pendientes ya no muestra la clave cruda.
+- **`payLabel`/`catLabel`**: patrón de fallback real — si la clave de
+  traducción no existe devuelve el valor crudo, nunca texto `pay.xxx`.
+- **Conversión de pedidos web**: ignora líneas cuyo producto fue eliminado
+  del catálogo y aborta con mensaje claro (`td.noProducts`) si el pedido
+  quedó sin líneas válidas; antes fallaba con TypeError.
+- **Fechas locales**: los 12 usos de `toISOString().slice(0,10)` (POS,
+  formularios con fecha por defecto, nombres de respaldo/CSV) pasan a
+  `dayKey()`, que formatea la fecha local; evita desfaces de un día cerca
+  de medianoche en Costa Rica (UTC-6).
+- **Edición bloqueada**: mensaje específico `inv.lockedEdit` al intentar
+  editar una factura aceptada o enviada a Hacienda (antes el genérico de
+  módulos no incluidos).
+- **Versiones**: `branding.json` y manifest en `5.4.6` (versionCode 3,
+  `android/VERSION_CODE`); pie de login actualizado de `v5.4.4` a `v5.4.6`.
+
 ## [5.4.0] — 2026-12-11
 
 Segunda ola de mejoras (#23–#39 del plan de evolución). Todo sigue 100 % offline:

@@ -13,9 +13,9 @@ obj/
 ecj.jar
 
 # Firma y artefactos generados (v5.3)
+# apk/ se versiona desde v5.4.6: el ZIP de descarga incluye el APK firmado
 *.keystore
 android/.keystore.pass
-apk/
 android/assets/www/index.html
 
 # Python
